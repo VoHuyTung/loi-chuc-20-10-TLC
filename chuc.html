@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/typeit@8.7.1/dist/index.umd.js"></script>
+  <meta charset="UTF-8">
+  <title>Lời chúc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="loiChuc"></h1>
+    <p class="note">Chúc bạn có một ngày 20/10 thật tuyệt vời! 🎉</p>
+  </div>
+
+  <!-- Confetti effect -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script src="data.js"></script>
+
+  <script>
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    function randomLoiChuc(ten) {
+      const randomIndex = Math.floor(Math.random() * loiChucList.length);
+      let loiChuc = loiChucList[randomIndex];
+      return loiChuc.replace('{ten}', ten);
+    }
+
+    const ten = getQueryParam("name") || "bạn";
+    const loiChuc = randomLoiChuc(ten);
+    new TypeIt("#loiChuc", {
+  strings: loiChuc,
+  speed: 60,
+  waitUntilVisible: true,
+  cursor: true
+}).go();
+
+    // Hiệu ứng confetti
+    confetti({
+      particleCount: 150,
+      spread: 120,
+      origin: { y: 0.6 }
+    });
+  </script>
+</body>
+</html>

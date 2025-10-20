@@ -1,0 +1,131 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  transition: background 0.5s ease-in-out;
+}
+
+.container {
+  background: rgba(255, 165, 0, 0.85); /* Cam vàng trong suốt */
+  padding: 40px;
+  margin: 100px auto;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  width: 80%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 12px 25px;
+  background: #ff8800;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e65c00;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 20px;
+  color: #fffbe8;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  transition: background 0.5s ease-in-out;
+}
+
+.container {
+  background: rgba(255, 165, 0, 0.85); /* Cam vàng trong suốt */
+  padding: 40px;
+  margin: 100px auto;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  width: 80%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 12px 25px;
+  background: #ff8800;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e65c00;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 20px;
+  color: #fffbe8;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+body {
+  background: url('https://scontent.fhan14-1.fna.fbcdn.net/v/t39.30808-6/550107275_1099649135705431_1901489795751064743_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeE_UE7uLSBHY8rgResCy47QNofD75qn-sM2h8Pvmqf6wyxRSNvZv2gwwSVHO0AQfQH5Ui3YsbZMTmw4m8yekgH6&_nc_ohc=uPqxdHYVFOUQ7kNvwHqDnYf&_nc_oc=AdmT1o7IkUTg-OlfjE-H3dQFJic9CdAXAPO7_RkeuOFvpO-QlEsg50xejyFgnrtMR08YNRv1W9w7BhHzHaT1iAxt&_nc_zt=23&_nc_ht=scontent.fhan14-1.fna&_nc_gid=hoiE_DcnQOXzAvrJG0TxAQ&oh=00_Aff830V4wLQMFKQnp18U2Sjpqa-IVa6gkNrUPwUWOcLxFg&oe=68FBAF15') no-repeat center center fixed;
+  background-size: cover;
+  ...
+}

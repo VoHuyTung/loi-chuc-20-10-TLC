@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Nhận lời chúc 20/10</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container fade-in">
+    <h1>💐 Nhập tên để nhận lời chúc 20/10 💌</h1>
+    <input type="text" id="nameInput" placeholder="Nhập tên của bạn">
+    <button onclick="submitName()">Nhận lời chúc!</button>
+  </div>
+
+  <script>
+    function submitName() {
+      const name = document.getElementById("nameInput").value.trim();
+      if (name === "") {
+        alert("Bạn chưa nhập tên!");
+        return;
+      }
+      window.location.href = "chuc.html?name=" + encodeURIComponent(name);
+    }
+  </script>
+</body>
+</html>
